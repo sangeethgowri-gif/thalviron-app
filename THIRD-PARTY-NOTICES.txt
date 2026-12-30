@@ -1,0 +1,18 @@
+Thalviron includes these third-party parts. Each remains under its own licence.
+
+- NVIDIA Parakeet TDT 0.6B v2 speech recognition model (int8 ONNX conversion), CC BY 4.0. https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2
+- Supertonic 3 voice model by Supertone Inc., OpenRAIL-M, with use restrictions that also apply to you. See app\supertonic\LICENSE. https://huggingface.co/Supertone
+- sherpa-onnx (k2-fsa), Apache-2.0. https://github.com/k2-fsa/sherpa-onnx
+- eSpeak NG (built into the sherpa-onnx library, used to pronounce words for the voice), GPL-3.0-or-later. The full licence text is in LICENSE-espeak-ng-GPL-3.0.txt. Source code of the version used:
+  https://github.com/csukuangfj/espeak-ng/archive/ed530aa113046142eb5115cf2fc9157854d0ffe1.zip
+  Source code and build scripts of the library that contains it (version 1.13.8):
+  https://github.com/k2-fsa/sherpa-onnx/tree/v1.13.8
+- ONNX Runtime (Microsoft), MIT.
+- whisper.cpp and ggml, MIT. Whisper base.en model (OpenAI), MIT.
+- Node.js runtime, MIT and the licences listed at https://github.com/nodejs/node/blob/main/LICENSE
+- Tauri and its Rust crates, mostly MIT or Apache-2.0.
+- three.js, MIT.
+- PDF.js (Mozilla), Apache-2.0.
+- Saira font, SIL Open Font License 1.1.
+
+FFmpeg is not included. Video tools use a copy you install yourself.
